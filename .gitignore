@@ -1,0 +1,11 @@
+# Documentos reais nunca devem ir para o repositório
+*.pdf
+arquivos/
+
+# Programas instalados localmente
+poppler*/
+*.exe
+
+# Arquivos do sistema
+Thumbs.db
+__pycache__/
